@@ -1,0 +1,149 @@
+{
+  "id": "7:512",
+  "name": "Button / Black",
+  "type": "FRAME",
+  "visible": true,
+  "locked": false,
+  "style": {
+    "fills": [
+      {
+        "type": "SOLID",
+        "visible": true,
+        "opacity": 1,
+        "blendMode": "NORMAL",
+        "color": {
+          "r": 0.054901961237192154,
+          "g": 0.0470588244497776,
+          "b": 0.0784313753247261
+        },
+        "boundVariables": {}
+      }
+    ],
+    "strokes": [
+      {
+        "type": "SOLID",
+        "visible": true,
+        "opacity": 1,
+        "blendMode": "NORMAL",
+        "color": {
+          "r": 0.364705890417099,
+          "g": 0.3803921639919281,
+          "b": 0.3960784375667572
+        },
+        "boundVariables": {}
+      }
+    ],
+    "strokeWeight": 1,
+    "strokeMiterLimit": 4,
+    "strokeCap": "NONE",
+    "strokeJoin": "MITER",
+    "cornerRadius": 8,
+    "blendMode": "PASS_THROUGH",
+    "opacity": 1
+  },
+  "children": [
+    {
+      "id": "7:521",
+      "name": "Icon / Default",
+      "type": "FRAME",
+      "visible": true,
+      "locked": false,
+      "style": {
+        "fills": [],
+        "strokes": [],
+        "strokeWeight": 1,
+        "strokeMiterLimit": 4,
+        "strokeCap": "NONE",
+        "strokeJoin": "MITER",
+        "cornerRadius": 0,
+        "blendMode": "PASS_THROUGH",
+        "opacity": 1
+      },
+      "children": [
+        {
+          "id": "7:522",
+          "name": "Ellipse 2960",
+          "type": "ELLIPSE",
+          "visible": true,
+          "locked": false,
+          "style": {
+            "fills": [],
+            "strokes": [
+              {
+                "type": "SOLID",
+                "visible": true,
+                "opacity": 1,
+                "blendMode": "NORMAL",
+                "color": {
+                  "r": 1,
+                  "g": 1,
+                  "b": 1
+                },
+                "boundVariables": {}
+              }
+            ],
+            "strokeWeight": 2,
+            "strokeMiterLimit": 4,
+            "strokeCap": "NONE",
+            "strokeJoin": "MITER",
+            "cornerRadius": 0,
+            "blendMode": "PASS_THROUGH",
+            "opacity": 1
+          }
+        }
+      ]
+    },
+    {
+      "id": "7:514",
+      "name": "Black Button",
+      "type": "TEXT",
+      "visible": true,
+      "locked": false,
+      "style": {
+        "fills": [
+          {
+            "type": "SOLID",
+            "visible": true,
+            "opacity": 1,
+            "blendMode": "NORMAL",
+            "color": {
+              "r": 1,
+              "g": 1,
+              "b": 1
+            },
+            "boundVariables": {}
+          }
+        ],
+        "strokes": [],
+        "strokeWeight": 1,
+        "strokeMiterLimit": 4,
+        "strokeCap": "NONE",
+        "strokeJoin": "MITER",
+        "blendMode": "PASS_THROUGH",
+        "opacity": 1,
+        "fontSize": 16,
+        "fontFamily": {
+          "family": "Manrope",
+          "style": "Bold"
+        },
+        "fontWeight": 700,
+        "textAlignHorizontal": "LEFT",
+        "textAlignVertical": "TOP",
+        "letterSpacing": {
+          "unit": "PERCENT",
+          "value": 0
+        },
+        "lineHeight": {
+          "unit": "PERCENT",
+          "value": 139.9999976158142
+        },
+        "textDecoration": "NONE",
+        "textCase": "ORIGINAL",
+        "textAutoResize": "WIDTH_AND_HEIGHT",
+        "paragraphIndent": 0,
+        "paragraphSpacing": 0,
+        "autoRename": true
+      }
+    }
+  ]
+}

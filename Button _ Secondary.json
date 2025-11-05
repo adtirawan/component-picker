@@ -1,0 +1,149 @@
+{
+  "id": "7:509",
+  "name": "Button / Secondary",
+  "type": "FRAME",
+  "visible": true,
+  "locked": false,
+  "style": {
+    "fills": [
+      {
+        "type": "SOLID",
+        "visible": true,
+        "opacity": 1,
+        "blendMode": "NORMAL",
+        "color": {
+          "r": 1,
+          "g": 1,
+          "b": 1
+        },
+        "boundVariables": {}
+      }
+    ],
+    "strokes": [
+      {
+        "type": "SOLID",
+        "visible": true,
+        "opacity": 1,
+        "blendMode": "NORMAL",
+        "color": {
+          "r": 0.9019607901573181,
+          "g": 0.9137254953384399,
+          "b": 0.9372549057006836
+        },
+        "boundVariables": {}
+      }
+    ],
+    "strokeWeight": 1,
+    "strokeMiterLimit": 4,
+    "strokeCap": "NONE",
+    "strokeJoin": "MITER",
+    "cornerRadius": 8,
+    "blendMode": "PASS_THROUGH",
+    "opacity": 1
+  },
+  "children": [
+    {
+      "id": "7:523",
+      "name": "Icon / Default",
+      "type": "FRAME",
+      "visible": true,
+      "locked": false,
+      "style": {
+        "fills": [],
+        "strokes": [],
+        "strokeWeight": 1,
+        "strokeMiterLimit": 4,
+        "strokeCap": "NONE",
+        "strokeJoin": "MITER",
+        "cornerRadius": 0,
+        "blendMode": "PASS_THROUGH",
+        "opacity": 1
+      },
+      "children": [
+        {
+          "id": "7:524",
+          "name": "Ellipse 2960",
+          "type": "ELLIPSE",
+          "visible": true,
+          "locked": false,
+          "style": {
+            "fills": [],
+            "strokes": [
+              {
+                "type": "SOLID",
+                "visible": true,
+                "opacity": 1,
+                "blendMode": "NORMAL",
+                "color": {
+                  "r": 0.12941177189350128,
+                  "g": 0.14509804546833038,
+                  "b": 0.1568627506494522
+                },
+                "boundVariables": {}
+              }
+            ],
+            "strokeWeight": 2,
+            "strokeMiterLimit": 4,
+            "strokeCap": "NONE",
+            "strokeJoin": "MITER",
+            "cornerRadius": 0,
+            "blendMode": "PASS_THROUGH",
+            "opacity": 1
+          }
+        }
+      ]
+    },
+    {
+      "id": "7:511",
+      "name": "Secondary Button",
+      "type": "TEXT",
+      "visible": true,
+      "locked": false,
+      "style": {
+        "fills": [
+          {
+            "type": "SOLID",
+            "visible": true,
+            "opacity": 1,
+            "blendMode": "NORMAL",
+            "color": {
+              "r": 0.12941177189350128,
+              "g": 0.14509804546833038,
+              "b": 0.1568627506494522
+            },
+            "boundVariables": {}
+          }
+        ],
+        "strokes": [],
+        "strokeWeight": 1,
+        "strokeMiterLimit": 4,
+        "strokeCap": "NONE",
+        "strokeJoin": "MITER",
+        "blendMode": "PASS_THROUGH",
+        "opacity": 1,
+        "fontSize": 16,
+        "fontFamily": {
+          "family": "Manrope",
+          "style": "Bold"
+        },
+        "fontWeight": 700,
+        "textAlignHorizontal": "LEFT",
+        "textAlignVertical": "TOP",
+        "letterSpacing": {
+          "unit": "PERCENT",
+          "value": 0
+        },
+        "lineHeight": {
+          "unit": "PERCENT",
+          "value": 139.9999976158142
+        },
+        "textDecoration": "NONE",
+        "textCase": "ORIGINAL",
+        "textAutoResize": "WIDTH_AND_HEIGHT",
+        "paragraphIndent": 0,
+        "paragraphSpacing": 0,
+        "autoRename": true
+      }
+    }
+  ]
+}
